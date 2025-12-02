@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Nuestro Local - Venice Alberic</title>
+  <meta name="description" content="Descubre nuestro local en Venice Alberic. Un espacio único para disfrutar de las mejores burgers y música en vivo. Tel: 634 80 97 87">
+  <meta name="keywords" content="local Venice Alberic, restaurante Alberic, ambiente Venice, fotos local">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://venice.es/local.html">
+  
+  <meta name="geo.region" content="ES-V">
+  <meta name="geo.placename" content="Alberic">
+  <meta name="geo.position" content="39.095;-0.533">
+  <meta name="ICBM" content="39.095, -0.533">
+  
+  <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./reset.css">
+  <link rel="stylesheet" href="./globalStyles.css">
+  <link rel="stylesheet" href="./components.css">
+  <link rel="stylesheet" href="./menu.css">
+  <link rel="stylesheet" href="./cookies.css">
+  <link rel="stylesheet" href="./image-gallery.css">
+  <link rel="stylesheet" href="./mobile-phone-fix.css">
+  <style>
+    .local__images__wrapper {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    @media only screen and (min-width: 768px) {
+      .local__images__wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+      }
+    }
+    
+    .local__image__box {
+      cursor: pointer;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid var(--yellow-gta);
+      transition: all 0.3s ease;
+      aspect-ratio: 4/3;
+    }
+    
+    .local__image__box:hover {
+      transform: translateY(-5px);
+      border-color: var(--pink-gta);
+      box-shadow: 0 0 20px rgba(255, 110, 173, 0.5);
+    }
+    
+    .local__image__box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Nav Section -->
+  <div class="nav">
+    <div class="container">
+      <div class="nav__wrapper">
+        <a href="./index.html" class="logo">
+<img src="./images/logo.png" alt="venice alberic" style="height:50px; width:auto;">
+        </a>
+        <nav>
+          <div class="nav__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="feather feather-menu">
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </div>
+          <div class="nav__bgOverlay"></div>
+          <ol class="nav__list">
+            <div class="nav__close">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="feather feather-x">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </div>
+            <div class="nav__list__wrapper">
+              <li><a class="nav__link" href="./index.html">Inicio</a></li>
+              <li><a class="nav__link" href="./menu.html">Menú</a></li>
+              <li><a class="nav__link" href="./local.html">Nuestro local</a></li>
+              <li><a class="nav__link" href="./contact.html">Informacion</a></li>
+              <li><a href="tel:+34634809787" class="btn primary-btn">Reservar mesa</a></li>
+            </div>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <!-- End Nav Section -->
+  
+  <!-- page Title -->
+  <section id="page__title">
+    <div class="container">
+      <h2 class="page__title__text">
+        Nuestro local
+      </h2>
+    </div>
+  </section>
+  
+  <!-- Local Images Section -->
+  <section id="menuImages">
+    <div class="container">
+      <div class="local__images__wrapper">
+        <div class="local__image__box">
+          <img src="./images/local6.jpeg" alt="Local Venice">
+        </div>
+        <div class="local__image__box">
+          <img src="./images/local2.jpeg" alt="Local Venice">
+        </div>
+        <div class="local__image__box">
+          <img src="./images/local3.jpeg" alt="Local Venice">
+        </div>
+        <div class="local__image__box">
+          <img src="./images/local4.jpeg" alt="Local Venice">
+        </div>
+                <div class="local__image__box">
+          <img src="./images/local5.jpeg" alt="Local Venice">
+        </div>
+                <div class="local__image__box">
+          <img src="./images/local1.jpeg" alt="Local Venice">
+        </div>
+                <div class="local__image__box">
+          <img src="./images/local7.jpeg" alt="Local Venice">
+        </div>
+                <div class="local__image__box">
+          <img src="./images/local8.jpeg" alt="Local Venice">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Local Images Section -->
+  
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer__wrapper">
+        <div class="footer__col1">
+          <div class="footer__logo">
+            <img src="./images/logo.png" alt="Venice Alberic">
+          </div>
+          <div class="footer__socials">
+            <h4 class="footer__socials__title">Síguenos</h4>
+            <ol class="footer__socials__list">
+              <li>
+                <a href="https://www.facebook.com/p/Venice-Food-Music-Alberic--100064822911771/" target="_blank" rel="noopener noreferrer">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                    class="feather feather-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/venice_alberic/" target="_blank" rel="noopener noreferrer">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                    class="feather feather-instagram">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+        <div class="footer__col2">
+          <h3 class="footer__text__title">
+            Enlaces
+          </h3>
+          <ol class="footer__text">
+            <li>
+              <a href="/index.html">Inicio</a>
+            </li>
+            <li>
+              <a href="./menu.html">Menú</a>
+            </li>
+            <li>
+              <a href="./local.html">Nuestro local</a>
+            </li>
+            <li>
+              <a href="./contact.html">Contacto</a>
+            </li>
+            <li>
+              <a href="./privacy.html">Política de privacidad</a>
+            </li>
+          </ol>
+        </div>
+        <div class="footer__col4">
+          <h3 class="footer__text__title">
+            Contacto
+          </h3>
+          <ol class="footer__text">
+            <li>
+              <a href="tel:+34634809787">+34 634 80 97 87</a>
+            </li>
+            <li>
+              <a href="#">Cam. Misana, 12, Alberic, Valencia</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="copyright">
+    <div class="container">
+      <p class="copyright__text">
+        Venice Alberic | <span id="currentYear"></span>
+      </p>
+    </div>
+  </div>
+  <!-- End Footer -->
+  
+  <!-- Cookie Banner -->
+  <div id="cookieBanner">
+    <div class="cookie__wrapper">
+      <p class="cookie__text">
+        Utilizamos cookies para mejorar tu experiencia en nuestro sitio web. Al continuar navegando, aceptas nuestra 
+        <a href="./privacy.html">Política de Privacidad</a> y el uso de cookies.
+      </p>
+      <div class="cookie__buttons">
+        <button id="acceptCookies" class="cookie__btn">Aceptar</button>
+        <button id="rejectCookies" class="cookie__btn cookie__btn--reject">Rechazar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+  <script src="./cookies.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const localImages = document.querySelectorAll('.local__image__box img');
+      
+      if (localImages.length === 0) return;
+
+      const lightbox = document.createElement('div');
+      lightbox.className = 'lightbox';
+      lightbox.innerHTML = `
+        <div class="lightbox__content">
+          <button class="lightbox__close">&times;</button>
+          <button class="lightbox__nav lightbox__prev">&#8249;</button>
+          <img class="lightbox__image" src="" alt="Imagen ampliada del local">
+          <button class="lightbox__nav lightbox__next">&#8250;</button>
+        </div>
+      `;
+      
+      document.body.appendChild(lightbox);
+
+      const lightboxImage = lightbox.querySelector('.lightbox__image');
+      const closeBtn = lightbox.querySelector('.lightbox__close');
+      const prevBtn = lightbox.querySelector('.lightbox__prev');
+      const nextBtn = lightbox.querySelector('.lightbox__next');
+      
+      let currentImageIndex = 0;
+      const images = Array.from(localImages);
+
+      function openLightbox(index) {
+        currentImageIndex = index;
+        lightboxImage.src = images[currentImageIndex].src;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        
+        if (images.length <= 1) {
+          prevBtn.style.display = 'none';
+          nextBtn.style.display = 'none';
+        } else {
+          prevBtn.style.display = 'block';
+          nextBtn.style.display = 'block';
+        }
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      function showPrevImage() {
+        currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+        lightboxImage.src = images[currentImageIndex].src;
+      }
+
+      function showNextImage() {
+        currentImageIndex = (currentImageIndex + 1) % images.length;
+        lightboxImage.src = images[currentImageIndex].src;
+      }
+
+      localImages.forEach((img, index) => {
+        img.parentElement.addEventListener('click', function() {
+          openLightbox(index);
+        });
+      });
+
+      closeBtn.addEventListener('click', closeLightbox);
+      prevBtn.addEventListener('click', showPrevImage);
+      nextBtn.addEventListener('click', showNextImage);
+
+      lightbox.addEventListener('click', function(e) {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (!lightbox.classList.contains('active')) return;
+        
+        if (e.key === 'Escape') {
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          showPrevImage();
+        } else if (e.key === 'ArrowRight') {
+          showNextImage();
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+# Robots.txt para Venice - Alberic
+
+User-agent: *
+Allow: /
+
+# Permitir indexación de todas las páginas importantes
+Allow: /index
+Allow: /menu
+Allow: /local
+Allow: /contact
+Allow: /privacy
+
+# Permitir CSS y JS para renderizado correcto
+Allow: /*.css$
+Allow: /*.js$
+
+# Sitemap
+Sitemap: https://venice.es/sitemap.xml
+
+# Crawl-delay (opcional, algunos bots lo respetan)
+Crawl-delay: 10
